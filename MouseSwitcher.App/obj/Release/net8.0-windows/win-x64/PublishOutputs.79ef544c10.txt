@@ -1,0 +1,3 @@
+P:\Visual Studio\source\repos\DeviceSwitcher\bin\MouseSwitcher.Apppublish\MouseSwitcher.App.pdb
+P:\Visual Studio\source\repos\DeviceSwitcher\bin\MouseSwitcher.Apppublish\DeviceSwitcher.Common.pdb
+P:\Visual Studio\source\repos\DeviceSwitcher\bin\MouseSwitcher.Apppublish\MouseSwitcher.App.exe

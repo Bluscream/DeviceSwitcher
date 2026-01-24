@@ -1,0 +1,12 @@
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\obj\Debug\net8.0-windows\DeviceSwitcher.Common.csproj.AssemblyReference.cache
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\obj\Debug\net8.0-windows\DeviceSwitcher.Common.GeneratedMSBuildEditorConfig.editorconfig
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\obj\Debug\net8.0-windows\DeviceSwitcher.Common.AssemblyInfoInputs.cache
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\obj\Debug\net8.0-windows\DeviceSwitcher.Common.AssemblyInfo.cs
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\obj\Debug\net8.0-windows\DeviceSwitcher.Common.csproj.CoreCompileInputs.cache
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\bin\Debug\net8.0-windows\DeviceSwitcher.Common.deps.json
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\bin\Debug\net8.0-windows\DeviceSwitcher.Common.dll
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\bin\Debug\net8.0-windows\DeviceSwitcher.Common.pdb
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\obj\Debug\net8.0-windows\DeviceSwitcher.Common.dll
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\obj\Debug\net8.0-windows\refint\DeviceSwitcher.Common.dll
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\obj\Debug\net8.0-windows\DeviceSwitcher.Common.pdb
+P:\Visual Studio\source\repos\DeviceSwitcher\DeviceSwitcher.Common\obj\Debug\net8.0-windows\ref\DeviceSwitcher.Common.dll

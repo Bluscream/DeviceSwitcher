@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "lmJqN2QnceY=",
+  "success": true,
+  "projectFilePath": "P:\\Visual Studio\\source\\repos\\DeviceSwitcher\\MouseSwitcher.App\\MouseSwitcher.App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Bluscream\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.23\\microsoft.net.illink.tasks.8.0.23.nupkg.sha512",
+    "C:\\Users\\Bluscream\\.nuget\\packages\\microsoft.win32.systemevents\\8.0.0\\microsoft.win32.systemevents.8.0.0.nupkg.sha512",
+    "C:\\Users\\Bluscream\\.nuget\\packages\\nefarius.utilities.devicemanagement\\5.2.0\\nefarius.utilities.devicemanagement.5.2.0.nupkg.sha512",
+    "C:\\Users\\Bluscream\\.nuget\\packages\\system.commandline\\2.0.2\\system.commandline.2.0.2.nupkg.sha512",
+    "C:\\Users\\Bluscream\\.nuget\\packages\\system.drawing.common\\8.0.0\\system.drawing.common.8.0.0.nupkg.sha512",
+    "C:\\Users\\Bluscream\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}
